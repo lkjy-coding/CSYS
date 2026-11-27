@@ -22,12 +22,6 @@
 
 在 GitHub／AC Git 同步上線，如果網路不通暢，將優先上線 AC Git。
 
-GitHub 跟 AC Git 會同步上線，啊如果網路不穩，會先上 AC Git。
-
-GitHub 同 AC Git 會同步上線，如果網路唔穩定，會優先上 AC Git。
-
-GitHub 同 AC Git 會同步上線，如果網路唔順，會優先上 AC Git。
-
 If the network is not smooth, AC Git will be prioritized for simultaneous launch on GitHub/AC Git.
 
 GitHub/AC Git에서 온라인 상태로 전환합니다. 네트워크가 제대로 연결되지 않으면 우선적으로 AC Git을 온라인 상태로 전환합니다.
